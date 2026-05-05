@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Icon Fitness Studio</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Merienda:wght@900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Anta&display=swap');
+
+        body {
+            background: linear-gradient(rgb(101, 101, 252), rgb(76, 76, 253), blue, black);
+            font-family: 'Nunito', sans-serif;
+        }
+
+        .hero-section {
+            background: url('./assets/images/bg.png') no-repeat center/cover;
+            padding: 250px 0;
+            color: white;
+            text-align: center;
+        }
+
+        .navbar-nav {
+            font-size: 1.25rem;
+        }
+
+        .card img {
+            height: auto;
+            object-fit: cover;
+        }
+
+        .contact-icon {
+            padding: 10px;
+        }
+
+        .contact-circle {
+            width: 48px;
+            height: 48px;
+            line-height: 48px;
+            background: white;
+            border-radius: 50%;
+            font-size: 1.4rem;
+            display: inline-block;
+            text-align: center;
+        }
+
+        h2,
+        h3 {
+            font-family: "Merienda", cursive;
+        }
+
+        p {
+            font-size: medium;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <img src="./assets/images/logo.png" width="60" alt="Icon Fitness Studio Logo">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item me-4"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item me-4"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item me-4"><a class="nav-link" href="#shop">Shop</a></li>
+                    <li class="nav-item me-4"><a class="nav-link" href="#feedback">Feedback</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <img src="./assets/images/iconlogo-1.png" class="img-fluid mb-3"
+                style="max-width:520px; width:100%;" alt="Icon Fitness Studio Main Logo">
+            <h1 class="fw-bold text-warning">We Educate Fitness & Discipline</h1>
+        </div>
+    </section>
+
+    <!-- FEATURES / ABOUT / SHOP -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 id="shop" class="text-center text-white mb-5">Our Features</h2>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 text-center">
+                        <img src="./assets/images/card-1.jpg" class="card-img-top" alt="First Class Equipments">
+                        <div class="card-body">
+                            <h5>First Class Equipments</h5>
+                            <p>High-quality equipment for safe and effective training.</p>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn btn-dark">See More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 text-center">
+                        <img src="./assets/images/card-2.jpg" class="card-img-top" alt="Cardio Machines">
+                        <div class="card-body">
+                            <h5>Cardio Machines</h5>
+                            <p>Best machines to improve stamina and burn calories.</p>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn btn-dark">See More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 text-center">
+                        <img src="./assets/images/card-3.jpg" class="card-img-top" alt="Personal Trainers">
+                        <div class="card-body">
+                            <h5>Personal Trainers</h5>
+                            <p>Expert trainers to guide your fitness journey.</p>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn btn-dark">See More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 text-center">
+                        <img src="./assets/images/card-4.jpg" class="card-img-top" alt="Workout Environment">
+                        <div class="card-body">
+                            <h5>Workout Environment</h5>
+                            <p>Spacious and comfortable workout space.</p>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn btn-dark">See More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEEDBACK -->
+    <section id="feedback" class="py-5">
+        <div class="container">
+            <h2 class="text-center text-white mb-4">Get In Touch</h2>
+
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                    <div class="card p-4" style="background: linear-gradient(120deg, rgb(114, 235, 103), green);">
+                        <form>
+                            <h2 class="text-center">Feedback</h2>
+                            <input type="text" class="form-control mb-3" placeholder="Name" required>
+                            <input type="text" class="form-control mb-3" placeholder="Phone Number" required>
+                            <input type="email" class="form-control mb-3" placeholder="Email ID" required>
+                            <input type="text" class="form-control mb-3" placeholder="Address" required>
+                            <textarea class="form-control mb-3 py-5" placeholder="Fill Your Suggestions"></textarea>
+                            <button class="btn btn-success w-100 bg-dark" type="submit">Submit</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-md-6 text-center">
+                    <img src="./assets/images/qr.jpg" class="img-fluid rounded shadow"
+                        alt="QR Code for Icon Fitness Studio">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACT -->
+    <footer id="contact" class="text-white text-center pt-5">
+        <div class="container">
+            <div class="row text-center text-md-start g-4">
+
+                <div class="col-md-3">
+                    <div class="contact-icon mb-2 text-center">
+                        <i class="fa fa-phone text-dark contact-circle"></i>
+                    </div>
+                    <h5 class="text-center">Phone</h5>
+                    <p class="text-center">+91 9876543210</p>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="contact-icon mb-2 text-center">
+                        <i class="fa fa-envelope text-dark contact-circle"></i>
+                    </div>
+                    <h5 class="text-center">Email</h5>
+                    <p class="text-center">Iconfitness@gmail.com</p>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="contact-icon mb-2 text-center">
+                        <i class="fa fa-clock text-dark contact-circle"></i>
+                    </div>
+                    <h5 class="text-center">Timing</h5>
+                    <p class="text-center">05:00 AM - 09:00 PM</p>
+                </div>
+
+                <div class="col-md-3 text-center">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3246.1292094234086!2d80.1430856!3d12.889833800000009!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52590057a928ed%3A0x7fc6f8ff98cc38ac!2sICON%20CROSSFIT%20FITNESS%20STUDIO%20MAPPEDU!5e1!3m2!1sen!2sin!4v1775539819843!5m2!1sen!2sin"
+                        width="160" height="120" style="border:0;" allowfullscreen loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Gym Location Map">
+                    </iframe>
+                </div>
+
+            </div>
+
+            <hr class="my-4">
+            <p class="text-center mb-0">© 2026 Icon Fitness Studio | Designed by Ezhilan</p>
+        </div>
+        <br>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
